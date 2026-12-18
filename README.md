@@ -116,7 +116,7 @@ Replace screenshot placeholders with your own files and update links after addin
 
 ## Author
 
-**Ognat Software Solutions**
+**Praveen Kumar A**
 
 ## Disclaimer
 
